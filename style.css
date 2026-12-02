@@ -347,6 +347,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 .key-learning { margin: 26px 0 0; padding: 18px 22px; background: var(--brand-wash); border-left: 3px solid var(--brand-heading); border-radius: 0 8px 8px 0; color: var(--case-strong); font-size: .92rem; line-height: 1.8; }
 .key-learning strong { color: var(--brand-heading); }
 .achievement-section { border-top: 1px solid var(--case-line); padding-top: 30px; margin-top: 42px; }
+.achievement-section .project-points { margin-bottom: 28px; }
 .achievement-intro { font-size: .88rem; line-height: 1.8; color: var(--case-meta); margin: -10px 0 24px; }
 .achievement-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; align-items: start; width: 100%; }
 @media (min-width: 641px) { .project-avene .achievement-grid { gap: 24px; } }
