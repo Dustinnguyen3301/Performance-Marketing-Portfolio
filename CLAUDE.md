@@ -1,6 +1,6 @@
 # CLAUDE.md — Performance Marketing Portfolio
 
-Personal portfolio of Dustin Nguyen (Performance Marketing Specialist, Vietnam).
+Personal portfolio of Dustin Nguyen (Senior Performance Marketing Specialist, Vietnam).
 Live: https://dustinngmarketing.com/
 
 ## Stack
