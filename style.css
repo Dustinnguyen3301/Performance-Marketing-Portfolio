@@ -312,6 +312,15 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 .case-result strong { color: var(--brand-title, var(--brand-color)); font-size: clamp(2.6rem,5vw,4.3rem); line-height: 1.1; letter-spacing: -.06em; }
 .case-result span { font-size: .85rem; font-weight: 700; }
 .case-result small { color: var(--case-meta); }
+.case-summary { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 28px; background: var(--brand-wash, var(--case-tint)); border: 1px solid var(--case-line); border-radius: 12px; padding: 26px 28px; margin: 0 0 34px; }
+.case-summary__label { font: 700 .72rem/1.6 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--brand-heading, var(--case-strong)); margin: 0 0 6px; }
+.case-summary__text p:not(.case-summary__label) { margin: 0 0 18px; font-size: .95rem; line-height: 1.6; color: var(--case-strong); }
+.case-summary__text ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; font-size: .9rem; line-height: 1.55; color: var(--case-body); }
+.case-summary__kpis { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-content: start; }
+.case-summary__kpis div { background: #fff; border: 1px solid var(--case-line); border-radius: 10px; padding: 16px 16px 14px; display: flex; flex-direction: column; gap: 6px; }
+.case-summary__kpis strong { font-size: clamp(1.4rem, 2.4vw, 1.9rem); line-height: 1.1; letter-spacing: -.04em; color: var(--brand-title, var(--brand-color)); }
+.case-summary__kpis span { font-size: .8rem; line-height: 1.45; color: var(--case-body); }
+@media (max-width: 900px) { .case-summary { grid-template-columns: minmax(0, 1fr); padding: 22px 20px; } }
 .case-status { background: #f5f5f5; color: var(--case-body); padding: 12px 16px; border-radius: 6px; font-size: .84rem; margin: 0 0 30px; }
 .case-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 42px; }
 .case-grid article { min-width: 0; border-top: 1px solid var(--case-line); padding-top: 30px; }
@@ -584,6 +593,10 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 
 /* 5: How I work */
 .process-section { padding-top: 0; }
+.bring-grid .process-step::after { display: none; }
+.bring-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+@media (max-width: 900px) { .bring-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .bring-grid { grid-template-columns: 1fr; } }
 .process-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; counter-reset: step; }
 .process-step { position: relative; border: 1px solid var(--line); border-radius: 12px; padding: 24px 20px; background: linear-gradient(145deg, #191919, #131313); }
 .process-step:not(:last-child)::after { content: "→"; position: absolute; right: -12px; top: 26px; color: var(--accent-bright); font-size: .9rem; z-index: 1; }
